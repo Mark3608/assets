@@ -1,0 +1,17 @@
+{
+  "name": "Taskmint Reward",
+  "symbol": "TKSM",
+  "type": "BEP20",
+  "decimals": 18,
+  "description": "Taskmint Reward Token for Taskmint ecosystem.",
+  "website": "https://taskmintapp.com",
+  "explorer": "https://bscscan.com/token/0xf6C3a17292Fc7893c142bcD992e204a6D4EE8C66",
+  "status": "active",
+  "id": "0xf6C3a17292Fc7893c142bcD992e204a6D4EE8C66",
+  "links": [
+    {
+      "name": "telegram",
+      "url": "https://t.me/TaskmintReward_bot"
+    }
+  ]
+}
